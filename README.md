@@ -14,26 +14,25 @@ las monedas.
 
 ## Instalación
 
-Clona el repositorio una vez que el equipo haya publicado los cambios.
+Si todavía no tienes el repositorio, clónalo y entra en su carpeta.
 
 ```bash
 git clone https://github.com/Keyner14/Yoshi-s-battle.git
 cd Yoshi-s-battle
-python -m venv .venv
 ```
 
-Si tu sistema usa otro nombre para el intérprete, crea el entorno con
-`python3 -m venv .venv` en Linux/macOS o `py -3 -m venv .venv` en Windows.
-
-Activa el entorno en Windows PowerShell.
+Desde la raíz del proyecto, crea y activa un entorno con Python 3.12.
+En Windows PowerShell usa estos comandos.
 
 ```powershell
+py -3.12 -m venv .venv
 .venv\Scripts\Activate.ps1
 ```
 
-Activa el entorno en Linux o macOS.
+En Linux o macOS usa estos comandos.
 
 ```bash
+python3.12 -m venv .venv
 source .venv/bin/activate
 ```
 
@@ -46,12 +45,17 @@ python -m pip install -r requirements.txt
 
 ## Ejecución
 
+Con el entorno activado, ejecuta este comando desde la carpeta que contiene
+`main.py`.
+
 ```bash
 python main.py
 ```
 
-La ejecución actual es una demostración del motor. Imprime las posiciones
-iniciales, las monedas, las puntuaciones y los movimientos válidos del primer turno.
+Elige la dificultad y pulsa **Jugar**. La máquina verde abre la partida.
+Controlas al Yoshi rojo. Haz clic en una casilla marcada para saltar, o usa
+las flechas o Tab para recorrer los destinos y Enter para confirmar. Puedes
+volver al menú con Escape y jugar otra partida desde la pantalla de resultados.
 
 ## Pruebas
 
@@ -66,7 +70,7 @@ python -m pytest -v
 | `game/` | Integrante 1. Tablero, jugadores, estados, reglas y API del motor. |
 | `ai/` | Integrante 2. Minimax, evaluación heurística y dificultades de profundidad 2, 4 y 6. |
 | `ui/`, `assets/` | Integrante 3. Interfaz Pygame, recursos e integración de IA y motor. |
-| `main.py` | Demostración local del motor. |
+| `main.py` | Entrada a la interfaz de Pygame. |
 | `tests/`, `docs/` | Pruebas del motor y documentación del proyecto. |
 
 Consulta la [arquitectura](docs/architecture.md) y el
@@ -96,6 +100,5 @@ los contratos compartidos antes de implementarlos.
 
 ## Estado actual
 
-El motor, su demostración, la API y las pruebas están implementados. Minimax,
-la heurística, el informe que la describe, la interfaz gráfica, los recursos
-visuales y la integración final están pendientes.
+El motor, Minimax y la interfaz de Pygame están integrados. El informe
+académico que explica la heurística está pendiente.

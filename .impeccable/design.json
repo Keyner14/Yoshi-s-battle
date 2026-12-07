@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-07T15:13:38.691Z",
+  "title": "Sistema de diseño de Yoshi's Battle",
+  "extensions": {
+    "colorMeta": {
+      "sky": {
+        "displayName": "Cielo",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.070 222.0)",
+          "oklch(26% 0.070 222.0)",
+          "oklch(38% 0.070 222.0)",
+          "oklch(49% 0.070 222.0)",
+          "oklch(61% 0.070 222.0)",
+          "oklch(72% 0.070 222.0)",
+          "oklch(84% 0.070 222.0)",
+          "oklch(95% 0.070 222.0)"
+        ]
+      },
+      "green": {
+        "displayName": "Verde",
+        "role": "primary",
+        "tonalRamp": [
+          "oklch(15% 0.097 157.8)",
+          "oklch(26% 0.097 157.8)",
+          "oklch(38% 0.097 157.8)",
+          "oklch(49% 0.097 157.8)",
+          "oklch(61% 0.097 157.8)",
+          "oklch(72% 0.097 157.8)",
+          "oklch(84% 0.097 157.8)",
+          "oklch(95% 0.097 157.8)"
+        ]
+      },
+      "red": {
+        "displayName": "Rojo",
+        "role": "secondary",
+        "tonalRamp": [
+          "oklch(15% 0.150 21.1)",
+          "oklch(26% 0.150 21.1)",
+          "oklch(38% 0.150 21.1)",
+          "oklch(49% 0.150 21.1)",
+          "oklch(61% 0.150 21.1)",
+          "oklch(72% 0.150 21.1)",
+          "oklch(84% 0.150 21.1)",
+          "oklch(95% 0.150 21.1)"
+        ]
+      },
+      "gold": {
+        "displayName": "Dorado",
+        "role": "tertiary",
+        "tonalRamp": [
+          "oklch(15% 0.132 88.2)",
+          "oklch(26% 0.132 88.2)",
+          "oklch(38% 0.132 88.2)",
+          "oklch(49% 0.132 88.2)",
+          "oklch(61% 0.132 88.2)",
+          "oklch(72% 0.132 88.2)",
+          "oklch(84% 0.132 88.2)",
+          "oklch(95% 0.132 88.2)"
+        ]
+      },
+      "ink": {
+        "displayName": "Tinta",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.035 172.5)",
+          "oklch(26% 0.035 172.5)",
+          "oklch(38% 0.035 172.5)",
+          "oklch(49% 0.035 172.5)",
+          "oklch(61% 0.035 172.5)",
+          "oklch(72% 0.035 172.5)",
+          "oklch(84% 0.035 172.5)",
+          "oklch(95% 0.035 172.5)"
+        ]
+      },
+      "muted": {
+        "displayName": "Verde apagado",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.040 144.9)",
+          "oklch(26% 0.040 144.9)",
+          "oklch(38% 0.040 144.9)",
+          "oklch(49% 0.040 144.9)",
+          "oklch(61% 0.040 144.9)",
+          "oklch(72% 0.040 144.9)",
+          "oklch(84% 0.040 144.9)",
+          "oklch(95% 0.040 144.9)"
+        ]
+      },
+      "paper": {
+        "displayName": "Crema",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.035 91.1)",
+          "oklch(26% 0.035 91.1)",
+          "oklch(38% 0.035 91.1)",
+          "oklch(49% 0.035 91.1)",
+          "oklch(61% 0.035 91.1)",
+          "oklch(72% 0.035 91.1)",
+          "oklch(84% 0.035 91.1)",
+          "oklch(95% 0.035 91.1)"
+        ]
+      },
+      "white": {
+        "displayName": "Marfil",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.015 98.3)",
+          "oklch(26% 0.015 98.3)",
+          "oklch(38% 0.015 98.3)",
+          "oklch(49% 0.015 98.3)",
+          "oklch(61% 0.015 98.3)",
+          "oklch(72% 0.015 98.3)",
+          "oklch(84% 0.015 98.3)",
+          "oklch(95% 0.015 98.3)"
+        ]
+      },
+      "brown": {
+        "displayName": "Madera",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.078 50.7)",
+          "oklch(26% 0.078 50.7)",
+          "oklch(38% 0.078 50.7)",
+          "oklch(49% 0.078 50.7)",
+          "oklch(61% 0.078 50.7)",
+          "oklch(72% 0.078 50.7)",
+          "oklch(84% 0.078 50.7)",
+          "oklch(95% 0.078 50.7)"
+        ]
+      },
+      "line": {
+        "displayName": "Arena",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.069 79.0)",
+          "oklch(26% 0.069 79.0)",
+          "oklch(38% 0.069 79.0)",
+          "oklch(49% 0.069 79.0)",
+          "oklch(61% 0.069 79.0)",
+          "oklch(72% 0.069 79.0)",
+          "oklch(84% 0.069 79.0)",
+          "oklch(95% 0.069 79.0)"
+        ]
+      },
+      "tile-light": {
+        "displayName": "Tierra clara",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.090 75.4)",
+          "oklch(26% 0.090 75.4)",
+          "oklch(38% 0.090 75.4)",
+          "oklch(49% 0.090 75.4)",
+          "oklch(61% 0.090 75.4)",
+          "oklch(72% 0.090 75.4)",
+          "oklch(84% 0.090 75.4)",
+          "oklch(95% 0.090 75.4)"
+        ]
+      },
+      "tile-dark": {
+        "displayName": "Tierra oscura",
+        "role": "neutral",
+        "tonalRamp": [
+          "oklch(15% 0.103 62.6)",
+          "oklch(26% 0.103 62.6)",
+          "oklch(38% 0.103 62.6)",
+          "oklch(49% 0.103 62.6)",
+          "oklch(61% 0.103 62.6)",
+          "oklch(72% 0.103 62.6)",
+          "oklch(84% 0.103 62.6)",
+          "oklch(95% 0.103 62.6)"
+        ]
+      }
+    }
+  },
+  "components": [
+    {
+      "name": "Acción principal",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Inicia o repite la partida.",
+      "html": "<button class=\"ds-button-principal\">Jugar</button>",
+      "css": ".ds-button-principal { background: #25714b; color: #fffdf2; border: 2px solid #213b33; border-radius: 12px; width: 365px; height: 52px; font: bold 19px Lato, DejaVu Sans, Arial, sans-serif; } .ds-button-principal:hover, .ds-button-principal:focus-visible { outline: 2px solid #213b33; outline-offset: 2px; }"
+    },
+    {
+      "name": "Acción secundaria",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Vuelve al menú o elige la dificultad.",
+      "html": "<button class=\"ds-button-secundaria\">Volver al menú</button>",
+      "css": ".ds-button-secundaria { background: #fffdf2; color: #213b33; border: 2px solid #d9bc8e; border-radius: 12px; width: 314px; height: 47px; font: bold 19px Lato, DejaVu Sans, Arial, sans-serif; } .ds-button-secundaria:hover, .ds-button-secundaria:focus-visible { outline: 2px solid #213b33; outline-offset: 2px; }"
+    },
+    {
+      "name": "Opción de dificultad",
+      "kind": "custom",
+      "refersTo": "difficulty-option",
+      "description": "Muestra la dificultad y la profundidad de búsqueda.",
+      "html": "<button class=\"ds-difficulty-option\" aria-pressed=\"false\"><span aria-hidden=\"true\">○</span>Intermedio<small>Prof. 4</small></button>",
+      "css": ".ds-difficulty-option { background: #fffdf2; color: #213b33; border: 2px solid #d9bc8e; border-radius: 10px; width: 365px; height: 49px; display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: 11px; padding: 0 12px; text-align: left; font: 20px DejaVu Sans, Arial, sans-serif; } .ds-difficulty-option small { color: #495d49; font-size: 16px; } .ds-difficulty-option:hover, .ds-difficulty-option:focus-visible { border-color: #213b33; }"
+    },
+    {
+      "name": "Dificultad seleccionada",
+      "kind": "custom",
+      "refersTo": "difficulty-option-selected",
+      "description": "Muestra la dificultad y la profundidad de búsqueda.",
+      "html": "<button class=\"ds-difficulty-selected\" aria-pressed=\"true\"><span aria-hidden=\"true\">◉</span>Principiante<small>Prof. 2</small></button>",
+      "css": ".ds-difficulty-selected { background: #ffd66d; color: #213b33; border: 2px solid #213b33; border-radius: 10px; width: 365px; height: 49px; display: grid; grid-template-columns: 20px 1fr auto; align-items: center; gap: 11px; padding: 0 12px; text-align: left; font: bold 20px DejaVu Sans, Arial, sans-serif; } .ds-difficulty-selected small { color: #495d49; font-size: 16px; } .ds-difficulty-selected:hover, .ds-difficulty-selected:focus-visible { border-color: #213b33; }"
+    },
+    {
+      "name": "Destino legal vacío",
+      "kind": "custom",
+      "refersTo": "board-cell",
+      "description": "El doble contorno y el punto indican un salto disponible.",
+      "html": "<button class=\"ds-board-cell\" aria-label=\"Destino legal vacío\"><span aria-hidden=\"true\"></span></button>",
+      "css": ".ds-board-cell { position: relative; width: 64px; height: 64px; display: grid; place-items: center; background: #e8be83; border: 1px solid #a7714d; box-shadow: inset 0 2px #f4d09a; } .ds-board-cell span { width: 12px; height: 12px; background: #213b33; border-radius: 50%; } .ds-board-cell::before, .ds-board-cell::after { content: ''; position: absolute; inset: 3px; border: 3px solid #213b33; border-radius: 10px; } .ds-board-cell::after { inset: 5px; border: 2px solid #ffd66d; border-radius: 8px; } .ds-board-cell:hover, .ds-board-cell:focus-visible { outline: 3px solid #fff6dc; outline-offset: -5px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Pradera retro",
+    "overview": "El cielo azul, las colinas y el suelo de bloques enmarcan las pantallas. Los paneles crema dejan espacio para leer y los sprites aportados dan identidad a jugadores y monedas.",
+    "dos": [
+      "Usa los sprites de `assets/images/` y conserva sus proporciones al escalarlos.",
+      "Combina color, rótulos y formas para distinguir el turno, la selección y los destinos legales."
+    ]
+  }
+}
