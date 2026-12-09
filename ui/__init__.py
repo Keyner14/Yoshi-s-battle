@@ -1,1 +1,1 @@
-"""Future Pygame interface consuming the public game API."""
+"""Pygame interface for Yoshi's Battle."""
