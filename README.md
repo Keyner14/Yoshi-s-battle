@@ -2,16 +2,14 @@
 
 **Universidad del Valle · Escuela de Ingeniería de Sistemas y Computación**
 
-**Asignatura** Inteligencia Artificial
+**Asignatura** Inteligencia Artificial Grupo 01
 
-Proyecto académico en Python que combina un juego de tablero para dos
-adversarios con una inteligencia artificial y una interfaz gráfica de escritorio.
+**Integrantes** 
 
-**Integrantes** · Completar con los nombres completos antes de la entrega.
+MENESES RECUERO KEYNER FERNANDO (2341611-2724)
+NOGUERA PINTO MATEO (2342673-3743)
+VARGAS MENDEZ REINEL FABIAN (2341158-2724)
 
-- [Nombre completo del integrante responsable del motor]
-- [Nombre completo del integrante responsable de la inteligencia artificial]
-- [Nombre completo del integrante responsable de la interfaz e integración]
 
 ## Descripción del juego
 
