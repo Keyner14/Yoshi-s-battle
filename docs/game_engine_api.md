@@ -52,15 +52,19 @@ successors = [
 ]
 ```
 
-La futura entrada de `ai` es `get_best_move(state: GameState, depth: int) -> Position`.
-Se espera llamarla en un turno de la máquina con una partida en curso. Las
-profundidades del enunciado son 2, 4 y 6.
+`ai.get_best_move(state: GameState, depth: int) -> Position` elige un destino
+legal para el jugador de `state.turn`. Requiere una profundidad entera positiva
+y lanza `ValueError` si la partida terminó o el jugador no tiene movimientos
+legales. La interfaz la llama en el turno de la máquina con una profundidad de
+2, 4 o 6, según la dificultad.
 
 ## Consulta desde la interfaz gráfica
 
-`get_valid_moves` sirve para consultar destinos sin avanzar el turno. La
-interfaz traduce cada clic a una fila y una columna enteras antes de llamar a
-`handle_click`. El ejemplo usa el turno actual y los destinos consultados.
+`get_valid_moves` sirve para consultar destinos sin avanzar el turno.
+`ui.game_screen.board_position` traduce un clic en el tablero a una fila y una
+columna enteras. `App.handle_human_turn` usa el destino y los movimientos
+consultados para decidir si aplica el salto. El siguiente ejemplo ilustra
+esa comprobación.
 
 ```python
 from game import GameState, PlayerType, Position, apply_move, get_valid_moves

@@ -1,7 +1,7 @@
 # Instrucciones del proyecto
 
 Yoshi's Battle es un proyecto académico de Inteligencia Artificial de la
-Universidad del Valle. Usa Python 3.11 o superior, pytest y Pygame para la futura
+Universidad del Valle. Usa Python 3.11 o superior, pytest y Pygame para la
 interfaz. Mantén el código modular, legible y fácil de explicar.
 
 ## Reglas
@@ -24,9 +24,9 @@ interfaz. Mantén el código modular, legible y fácil de explicar.
 - Integrante 1 mantiene `game/`, que contiene el tablero, los jugadores, el
   estado, las reglas y el motor. Sus dependencias son de la biblioteca estándar.
 - Integrante 2 mantiene `ai/`, con Minimax, la heurística y las profundidades
-  2, 4 y 6. La futura entrada es `get_best_move(state, depth) -> Position`.
+  2, 4 y 6. La entrada pública de la IA es `get_best_move(state, depth) -> Position`.
 - Integrante 3 mantiene `ui/`, `assets/` y la integración con Pygame.
-- `main.py` es la entrada de ejecución, `tests/` contiene pruebas y `docs/`
+- `main.py` inicia la interfaz de Pygame, `tests/` contiene pruebas y `docs/`
   describe la arquitectura y la API.
 - Trabaja en el módulo asignado. Coordina los cambios fuera de ese alcance y
   los cambios a los contratos compartidos. Evita cambios innecesarios.

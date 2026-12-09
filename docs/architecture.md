@@ -1,8 +1,8 @@
 # Arquitectura
 
 El paquete `game` usa la biblioteca estándar y exporta una API común para
-`ai`, `ui` y la demostración en `main.py`. Las pruebas de `tests/` pueden
-ejecutarse sin inicializar Pygame.
+`ai` y `ui`. `main.py` inicia la interfaz de Pygame mediante `ui.app.run`.
+Las pruebas del motor y de la IA se ejecutan sin inicializar Pygame.
 
 | Módulo | Responsabilidad |
 | --- | --- |
@@ -23,6 +23,10 @@ Una semilla opcional controla un generador aleatorio local durante la
 inicialización. El muestreo sin reemplazo asigna primero las monedas normales y
 luego las dos posiciones de inicio. Las transiciones posteriores son deterministas.
 
-La estructura conserva todos los directorios y módulos propuestos. Los
-directorios de recursos vacíos incluyen `.gitkeep`. Los módulos de `ai` y
-`ui` contienen documentación de sus responsabilidades para la siguiente fase.
+`ai` implementa Minimax con profundidad limitada y poda alfa-beta. Usa el
+motor para generar sucesores y evalúa los estados desde la perspectiva de la
+máquina. Los niveles de dificultad fijan profundidades de 2, 4 y 6.
+
+`ui` gestiona la selección de dificultad, la partida y el resultado. Traduce
+las acciones del jugador a movimientos del motor y ejecuta la búsqueda de la
+máquina en un hilo de trabajo. Carga los sprites desde `assets/images/`.
